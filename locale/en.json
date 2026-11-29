@@ -1,0 +1,16 @@
+{
+	"meta": {
+		"title": "Programmer Almanac",
+		"description": "Adds an almanac entry to the session header: that day's programmer fortune with lucky and unlucky activities, a seat direction and drinks.",
+		"detail": "docs/DETAIL.md"
+	},
+	"label": "Almanac",
+	"open": "Open the programmer almanac",
+	"title": "Programmer Almanac",
+	"previous": "Previous day",
+	"next": "Next day",
+	"today": "Today",
+	"loading": "Flipping the almanac…",
+	"error": "Failed to load",
+	"retry": "Retry"
+}

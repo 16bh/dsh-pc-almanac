@@ -1,0 +1,61 @@
+{
+	"name": "dsh-pc-almanac",
+	"version": "0.1.0",
+	"description": "Programmer almanac for DeepSeek Harness — the 程序员老黄历 fortune of any date (lucky / unlucky activities, seat direction, drinks) in the session header.",
+	"type": "module",
+	"main": "index.js",
+	"exports": {
+		".": "./index.js",
+		"./client": "./client.js",
+		"./locale/*.json": "./locale/*.json",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"index.js",
+		"client.js",
+		"lib/fortune.js",
+		"lib/define.json",
+		"lib/upstream-LICENSE",
+		"cordis.patch.yml",
+		"locale/*.json",
+		"docs",
+		"README.md"
+	],
+	"scripts": {
+		"build:client": "node scripts/build-client.mjs"
+	},
+	"keywords": [
+		"dsh",
+		"dsh-plugin",
+		"deepseek-harness",
+		"almanac",
+		"fortune",
+		"calendar"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/16bh/dsh-pc-almanac.git"
+	},
+	"bugs": {
+		"url": "https://github.com/16bh/dsh-pc-almanac/issues"
+	},
+	"homepage": "https://github.com/16bh/dsh-pc-almanac#readme",
+	"license": "MIT",
+	"dsh": {
+		"bundle": {
+			"patch": "./cordis.patch.yml"
+		},
+		"client": {
+			"inject": [
+				"@deepseek-ai/dsh-client-locale",
+				"@deepseek-ai/dsh-client-ui-slots",
+				"@deepseek-ai/dsh-client-ui-conversation"
+			],
+			"platform": "web"
+		},
+		"manifestVersion": 1
+	},
+	"devDependencies": {
+		"esbuild": "^0.25.0"
+	}
+}
