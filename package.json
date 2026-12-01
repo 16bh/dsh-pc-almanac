@@ -1,6 +1,6 @@
 {
 	"name": "dsh-pc-almanac",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Programmer almanac for DeepSeek Harness — the 程序员老黄历 fortune of any date (lucky / unlucky activities, seat direction, drinks) in the session header.",
 	"type": "module",
 	"main": "index.js",
